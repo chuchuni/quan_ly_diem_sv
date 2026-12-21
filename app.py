@@ -10,7 +10,7 @@ st.title("QUẢN LÝ ĐIỀM SINH VIÊN")
 
 # 1. Tạo dữ liệu DataFrame
 data = {
-   "Họ và tên": ["Nguyễn Văn An", "Trần Thị Bình", "Lâm Thùy Chi", "Hà Văn Dũng", "Trần Lê Minh", "Nguyễn Tuyết Lan", "Trần Ngọc Mi Mi", "Đỗ Văn Nam", "Nguyễn Hoài Phúc", "Lê Ngọc Mai Trang"],
+    "Họ và tên": ["Nguyễn Văn An", "Trần Thị Bình", "Lâm Thùy Chi", "Hà Văn Dũng", "Trần Lê Minh", "Nguyễn Tuyết Lan", "Trần Ngọc Mi Mi", "Đỗ Văn Nam", "Nguyễn Hoài Phúc", "Lê Ngọc Mai Trang"],
     "Chuyên cần": [8.0, 9.0, 7.0, 9.5, 7.5, 6.0, 9.0, 7.0, 8.0, 9.5],
     "Giữa kỳ": [7.5, 8.0, 6.0, 9.0, 7.0, 5.5, 8.5, 6.5, 7.5, 9.0],
     "Cuối kỳ": [8.0, 8.5, 7.0, 9.0, 7.5, 6.0, 8.5, 7.5, 7.5, 9.5]
